@@ -16,7 +16,7 @@ There is no build step: `npm run build` only prints a message. Three.js 0.160.0 
 - `index.html`, `index.css`, `index.js`: the page, its styles and the scene code.
 - `assets/`: texture, displacement, normal, specular and ambient-occlusion maps.
 - `archive/`: earlier modular scene code (`scene.js`, `head.js`, `eyes.js`, `shaders.js`, ...) and `config.json`; not loaded by `index.html`.
-- `vercel.json`: Vercel deploys `main` only.
+- `vercel.json`: Vercel deploys `main` only, and skips the build when only Markdown, `docs/` or `LICENSE` changed.
 
 ## Verification
 
