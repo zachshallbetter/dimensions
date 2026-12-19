@@ -1,6 +1,8 @@
 # dimensions
 
-An interactive 3D head rendered in the browser with Three.js (package name `focus-head`): displacement-mapped geometry, eyes that follow the pointer, a cursor-driven specular light, bloom post-processing, and a control panel for eye position, lighting, field of view and displacement scale.
+**Explore an interactive Three.js portrait that follows your pointer.** Adjust eye position, lighting, field of view, and surface displacement in the browser.
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 ## Quick start
 
