@@ -1,8 +1,8 @@
-# dimensions
+# Dimensions
 
 **Explore an interactive Three.js portrait that follows your pointer.** Adjust eye position, lighting, field of view, and surface displacement in the browser.
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![package: 0.1.0](https://img.shields.io/badge/package-0.1.0-1bb39c)](package.json)
 
 ## Quick start
 
